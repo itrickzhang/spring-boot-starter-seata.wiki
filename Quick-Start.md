@@ -9,7 +9,7 @@ Business Service购买商品的业务逻辑。整个业务逻辑由3个微服务
 ![请求逻辑](https://github.com/itrickzhang/spring-boot-starter-seata/blob/master/doc/images/%E8%B0%83%E7%94%A8%E9%80%BB%E8%BE%91.jpg)
 
 ## fescar下载
-[下载地址](https://github.com/seata/seata/releases)
+下载地址:https://github.com/alibaba/fescar/releases
 
 ## 脚本
 ### 业务脚本
@@ -85,3 +85,4 @@ CREATE TABLE `undo_log` (
         return SUCCESS;
     }
 ```
+## demo运行
