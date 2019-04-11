@@ -1,1 +1,1 @@
-* (快速入门)[https://github.com/itrickzhang/spring-boot-starter-seata/wiki/Quick-Start]
+* [快速入门](https://github.com/itrickzhang/spring-boot-starter-seata/wiki/Quick-Start)
