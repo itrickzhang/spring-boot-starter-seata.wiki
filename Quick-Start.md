@@ -7,3 +7,11 @@ Business Service购买商品的业务逻辑。整个业务逻辑由3个微服务
 * Account service: 借记用户帐户上的余额.
 ## 请求逻辑
 ![请求逻辑](https://github.com/itrickzhang/spring-boot-starter-seata/blob/master/doc/images/%E8%B0%83%E7%94%A8%E9%80%BB%E8%BE%91.jpg)
+## 集成
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-seata</artifactId>
+    <version>${project.version}</version>
+</dependency>
+```
