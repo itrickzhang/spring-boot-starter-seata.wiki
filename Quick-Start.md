@@ -15,3 +15,21 @@ Business Service购买商品的业务逻辑。整个业务逻辑由3个微服务
     <version>${project.version}</version>
 </dependency>
 ```
+## 使用
+使用注解@GlobalTransactional
+```
+    @GlobalTransactional(timeoutMills = 300000, name = "spring-cloud-demo-tx")
+    @RequestMapping(value = "/fescar/feign", method = RequestMethod.GET, produces = "application/json")
+    public String feign() {
+        LOGGER.info("business Service Begin ... xid: " + RootContext.getXID());
+        String result = storageService.storage(COMMODITY_CODE, ORDER_COUNT);
+        if (!SUCCESS.equals(result)) {
+            throw new RuntimeException();
+        }
+        result = orderService.order(USER_ID, COMMODITY_CODE, ORDER_COUNT);
+        if (!SUCCESS.equals(result)) {
+            throw new RuntimeException();
+        }
+        return SUCCESS;
+    }
+```
