@@ -86,3 +86,8 @@ CREATE TABLE `undo_log` (
     }
 ```
 ## demo运行
+[spring-boot-starter-seata-sample](https://github.com/itrickzhang/spring-boot-starter-seata/tree/master/spring-boot-starter-seata-sample)
+* Start AccountService
+* Start StorageService
+* Start OrderService
+* Run BusinessService for demo test
